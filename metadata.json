@@ -1,0 +1,6 @@
+{
+  "name": "Physix",
+  "description": "The ultimate responsive physics learning companion. Complete with formulas, interactive step-by-step solver, derivations, practice questions, flashcards, and server-side Gemini AI physics assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
